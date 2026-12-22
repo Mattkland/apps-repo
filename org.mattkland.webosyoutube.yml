@@ -1,0 +1,9 @@
+title: Matts YouTube
+iconUri: https://raw.githubusercontent.com/Mattkland/webos-youtube/main/icon.png
+manifestUrl: https://github.com/Mattkland/webos-youtube/releases/latest/download/manifest.json
+category: entertainment
+pool: main
+description: |
+  A lightweight, fast YouTube player for old webOS TVs. Search, watch, and enjoy — no bloat.
+funding:
+  github: [Mattkland]
